@@ -1,20 +1,24 @@
 # WatchEver
 
-Pair a newer Apple Watch with a jailbroken iPhone running iOS 18.1.1. WatchEver adapts the pairing exchange in `terminusd` so the stock Watch app can complete setup.
+Pair a newer Apple Watch with a jailbroken iPhone running iOS 18. WatchEver adapts the pairing exchange in `terminusd` so the stock Watch app can complete setup.
 
 **[Download Beta 1](https://github.com/Helveticon/WatchEver/releases/tag/v0.5.19-beta.1)** · Experimental · Rootless
 
-## What worked
+## Everyday use
 
-One Series 8 completed setup on the second attempt with the same build. App Store, FaceTime and Apple Music worked afterward. The first attempt reached the paired screen, then lost the connection during setup.
+Once paired, the Series 8 works very well in daily use. The App Store, FaceTime and Apple Music all work. **Some features only work when the iPhone’s jailbreak is inactive.** See [known issues](#known-issues) for details.
+
+## Tested configuration
+
+Beta 1 completed setup on the second attempt. The first attempt lost the connection after the Watch app showed the paired screen.
 
 | Component | Tested configuration |
 | --- | --- |
 | iPhone | iPhone 11, iOS 18.1.1 (22B91) |
 | Watch | Series 8 GPS, 41 mm (Watch6,14), watchOS 26.6 (23U67) |
-| Environment | Dopamine active, PairBack settings applied, watched disabled |
+| During pairing | Dopamine active, PairBack settings applied, watched disabled |
 
-The tweak checks the iOS build and daemon binary before activating. Other builds and device combinations are unverified. PairBack settings were already present during testing. The package does not apply them automatically.
+The tweak checks the iOS build and daemon binary before activating. Beta 1 requires iOS 18.1.1 (22B91). Other device combinations remain unverified. PairBack settings were already present during testing. The package does not apply them automatically.
 
 ## Trying the beta
 
@@ -26,7 +30,20 @@ Keep a working pair intact. Use a test watch if possible. A failed setup may req
 
 ## Known issues
 
-Card provisioning in Apple Pay, Find People locations, Find My Watch status, automatic app installation and some watch face edits had problems on the test pair. Blood Oxygen measurements also failed offline. The cause of each issue remains open. Notification delivery and reconnect reliability need more testing.
+After pairing, we tested the same devices with Dopamine active and inactive.
+
+| Feature | Jailbreak active | Jailbreak inactive |
+| --- | --- | --- |
+| Blood Oxygen tracking | Unavailable | Works |
+| Respiratory rate tracking | Unavailable | Works |
+| Apple Pay card sync to the watch | Fails | Works |
+| Overnight wrist temperature tracking | No readings | No readings |
+
+For Apple Pay, disable the jailbreak on the iPhone before syncing cards to the watch. This observation covers card setup only.
+
+Find My remains unreliable. Find People can list contacts without showing their locations, and the Apple Account page can show Find My Watch as off.
+
+Automatic app installation and some watch face edits also failed in earlier tests. We haven’t confirmed whether disabling the jailbreak helps with either issue. Notification delivery and reconnect reliability still need more testing.
 
 ## Reporting a problem
 
