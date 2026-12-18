@@ -45,6 +45,12 @@ Find My remains unreliable. Find People can list contacts without showing their 
 
 Automatic app installation and some watch face edits also failed in earlier tests. We haven’t confirmed whether disabling the jailbreak helps with either issue. Notification delivery and reconnect reliability still need more testing.
 
+## Source and package
+
+[Beta 1 source](source/) includes the tweak, tests, build scripts and vendored dependencies. On macOS with Xcode and the iOS SDK installed, run `python3 build.py` from `source/`. Build output goes to `source/dist/`.
+
+The [original .deb](packages/local.pairback.framing_0.5.19_iphoneos-arm64.deb) matches the release asset. Run `shasum -a 256 -c SHA256SUMS` from [packages/](packages/) to verify it. The source was added after the Beta 1 tag. Use the main branch for the code.
+
 ## Reporting a problem
 
 [Open an issue](https://github.com/Helveticon/WatchEver/issues/new) with both device models, OS builds, tweak version, the last screen reached and the exact error. Remove account information, serial numbers and device addresses from screenshots. Keep full system logs private.
