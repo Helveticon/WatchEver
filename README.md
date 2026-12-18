@@ -1,8 +1,8 @@
-# WatchEver
+# RePair
 
-Pair a newer Apple Watch with a jailbroken iPhone running iOS 18. WatchEver adapts the pairing exchange in `terminusd` so the stock Watch app can complete setup.
+Pair a newer Apple Watch with a jailbroken iPhone running iOS 18. RePair adapts the pairing exchange in `terminusd` so the stock Watch app can complete setup.
 
-**[Download Beta 1](https://github.com/Helveticon/WatchEver/releases/tag/v0.5.19-beta.1)** · Experimental · Rootless
+**[Download Beta 1](https://github.com/Helveticon/rePair/releases/tag/v0.5.19-beta.1)** · Experimental · Rootless
 
 ## Everyday use
 
@@ -53,7 +53,7 @@ The [original .deb](packages/local.pairback.framing_0.5.19_iphoneos-arm64.deb) m
 
 ## Reporting a problem
 
-[Open an issue](https://github.com/Helveticon/WatchEver/issues/new) with both device models, OS builds, tweak version, the last screen reached and the exact error. Remove account information, serial numbers and device addresses from screenshots. Keep full system logs private.
+[Open an issue](https://github.com/Helveticon/rePair/issues/new) with both device models, OS builds, tweak version, the last screen reached and the exact error. Remove account information, serial numbers and device addresses from screenshots. Keep full system logs private.
 
 ## Credits
 
